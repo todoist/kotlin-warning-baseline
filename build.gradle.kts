@@ -14,6 +14,7 @@ version = property("version") as String
 
 dependencies {
     compileOnly("org.jetbrains.kotlin:kotlin-gradle-plugin")
+    testImplementation("junit:junit:4.13.2")
 }
 
 val pluginName = "KotlinWarningBaseline"
